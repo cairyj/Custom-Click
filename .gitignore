@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# PyInstaller 打包产物（exe 请通过 GitHub Releases 发布，不要提交进仓库）
+build/
+dist/
+*.spec
+
+# IDE / 编辑器
+.idea/
+.vscode/
+.kiro/
+
+# 日志与临时文件
+*.log
+_*.ps1
+_*.txt
+_smoke.py
+_shot.py
+
+# 系统文件
+Thumbs.db
+.DS_Store
+Desktop.ini

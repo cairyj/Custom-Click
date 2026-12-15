@@ -1,0 +1,5 @@
+# 文本文件在仓库中统一使用 LF，检出时按本机系统转换
+* text=auto
+
+*.png binary
+*.exe binary
